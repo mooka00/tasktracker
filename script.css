@@ -1,0 +1,154 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #e8e8e8;
+    padding: 20px;
+}
+
+#issueMessage,
+#placeMessage,
+#categoryMessage {
+    color: red;
+    font-size: 13px;
+}
+
+.main {
+    max-width: 800px;
+    margin: 0 auto;
+    background-color: #ffffff;
+    border: 1px solid #bbb;
+    border-radius: 8px;
+    padding: 25px;
+}
+
+.all {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.header {
+    text-align: center;
+    font-size: 22px;
+    margin-bottom: 5px;
+}
+
+.form {
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+    align-items: flex-start;
+}
+
+.issue,
+.place,
+.category {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    flex: 1;
+}
+
+.form label {
+    font-size: 14px;
+}
+
+.form input,
+.form select {
+    padding: 6px;
+    border: 1px solid #aaa;
+    border-radius: 4px;
+    font-size: 14px;
+}
+
+.addApplication {
+    background-color: #4a7bd0;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    padding: 8px 14px;
+    font-size: 14px;
+    cursor: pointer;
+    margin-top: 22px;
+}
+
+.addApplication:hover {
+    background-color: #3a63ad;
+}
+
+.applications {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.filters {
+    display: flex;
+    gap: 20px;
+    padding: 10px 0;
+}
+
+.onlyOpen,
+.onlyClose {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 14px;
+}
+
+.list {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.li {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 10px;
+    background-color: #f4f4f4;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 14px;
+}
+
+.buttons {
+    display: flex;
+    gap: 8px;
+    margin-left: auto;
+}
+
+.buttonMake {
+    background-color: #5cb35c;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    padding: 6px 10px;
+    font-size: 13px;
+    cursor: pointer;
+}
+
+.buttonMake:hover {
+    background-color: #4a9a4a;
+}
+
+.buttonDelet3 {
+    background-color: #d9534f;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    padding: 6px 10px;
+    font-size: 13px;
+    cursor: pointer;
+}
+
+.buttonDelet3:hover {
+    background-color: #c9302c;
+}

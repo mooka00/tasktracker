@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Заявки корпуса</title>
+    <link rel="stylesheet" href="script.css">
+    <script src="java.js" defer></script>
+</head>
+<body>
+    <div class="main">
+        <div class="all">
+            <h1 class="header">Заявки корпуса:</h1>
+            <div class="form">
+                <div class="issue">
+                    <label for="issue">Что случилось?</label>
+                    <input type="text" id="issue">
+                    <p id="issueMessage"></p>
+                </div>
+                <div class="place">
+                    <label for="place">Где?</label>
+                    <input type="text" id="place">
+                    <p id="placeMessage"></p>
+                </div>
+                <div class="category">
+                    <label for="category">Категория:</label>
+                    <select id="category">
+                        <option value="notSelected">Выберите категорию</option>
+                        <option value="Оборудование">Оборудование</option>
+                        <option value="Аудитория">Аудитория</option>
+                        <option value="Другое">Другое</option>
+                    </select>
+                    <p id="categoryMessage"></p>
+                </div>
+                <button type="button" id="addApplication" class="addApplication">Отправить заявку</button>
+            </div>
+            <div class="applications">
+                <div class="filters">
+                    <div class="onlyOpen">
+                        <label for="checkboxOpen">Только открытые:</label>
+                        <input type="checkbox" id="checkboxOpen">
+                    </div>
+                    <div class="onlyClose">
+                        <label for="checkboxClose">Только закрытые:</label>
+                        <input type="checkbox" id="checkboxClose">
+                    </div>
+                </div>
+                <ul id="listApplication" class="list"></ul>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
